@@ -1,0 +1,2 @@
+# -Arduino-Based-Automatic-Irrigation-System-for-Efficient-water-Management-in-Agriculture-
+This project is a smart irrigation system designed using Arduino Uno, soil moisture sensors, relay module, and water pump to automate the watering process in agricultural fields. The system continuously monitors soil moisture levels and automatically turns the pump ON/OFF based on predefined threshold values.
